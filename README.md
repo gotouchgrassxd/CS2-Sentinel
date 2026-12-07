@@ -1,2 +1,2 @@
 # CS2-Sentinel
-Linux Bash CS2 cheat scanner
+Specjalny stworzony Anti-Cheat dla Franka, przez to ze tyle razy cheatuje i przegrywa w dodatku!
